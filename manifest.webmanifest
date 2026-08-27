@@ -1,0 +1,18 @@
+{
+  "name": "MFL 23 Draft Board",
+  "short_name": "MFL23 Draft",
+  "description": "Taco Corp's mobile draft-day model and live recommendation board.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e7",
+  "theme_color": "#174c37",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
