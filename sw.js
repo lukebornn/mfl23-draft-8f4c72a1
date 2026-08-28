@@ -1,4 +1,4 @@
-const CACHE = 'mfl23-draft-v1';
+const CACHE = 'mfl23-draft-v2-20260828';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', event => {
